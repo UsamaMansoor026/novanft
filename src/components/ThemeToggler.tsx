@@ -11,7 +11,7 @@ export const ThemeToggle: React.FC = () => {
       onClick={toggleTheme}
       aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}
       aria-pressed={isDark}
-      className="p-2 rounded-lg border border-[var(--color-border)] hover:scale-105 transition-transform duration-200 shadow-md"
+      className="p-2 rounded-lg border border-[var(--color-border)] hover:scale-105 transition-transform duration-200 shadow-md cursor-pointer"
       style={{
         background: "var(--color-surface)",
         color: "var(--color-heading)",

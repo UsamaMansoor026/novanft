@@ -32,7 +32,7 @@ const Hero: React.FC = () => {
         <img
           src="https://stability-images-upload.s3.amazonaws.com/v1_txt2img_9e4b58fc-3f6c-482b-8702-4f0a27e41f36.png"
           alt="Hero"
-          className="rounded-lg max-w-xs md:max-w-md lg:max-w-lg w-full object-contain"
+          className="rounded-lg md:max-w-md lg:max-w-lg w-full object-contain"
         />
       </motion.div>
     </section>

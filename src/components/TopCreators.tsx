@@ -60,7 +60,7 @@ const TopCreators: React.FC = () => {
         </p>
       </div>
 
-      <div className="grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+      <div className="grid gap-6 xs:grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {creators.map((creator) => (
           <CreatorCard key={creator.id} creator={creator} />
         ))}

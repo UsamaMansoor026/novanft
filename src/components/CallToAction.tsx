@@ -15,13 +15,13 @@ const CallToAction: React.FC = () => {
         <div className="flex justify-center gap-4 flex-wrap">
           <Link
             to="/explore"
-            className="bg-white text-primary-start font-semibold px-6 py-3 rounded-lg hover:bg-gray-100 transition-colors duration-300"
+            className="bg-white text-primary-start font-semibold px-6 py-3 rounded-lg hover:bg-gray-100 transition-colors duration-300 hover:shadow-md hover:shadow-primary-start"
           >
             Explore Now
           </Link>
           <Link
             to="/signup"
-            className="bg-primary-dark font-semibold px-6 py-3 rounded-lg hover:bg-primary-dark/80 transition-colors duration-300"
+            className="bg-primary-end font-semibold px-6 py-3 rounded-lg hover:bg-primary-dark/80 transition-colors duration-300 hover:shadow-md hover:shadow-primary-end"
           >
             Get Started
           </Link>

@@ -47,7 +47,7 @@ const Navbar: React.FC = () => {
           <div className="flex items-center gap-4">
             <Link
               to="/"
-              className="text-lg font-semibold gradient-text select-none"
+              className="text-xl font-bold gradient-text select-none"
             >
               NovaNFT
             </Link>
@@ -115,7 +115,6 @@ const Navbar: React.FC = () => {
               label="Pricing"
               onClick={() => setOpen(false)}
             />
-            <NavLink to="/docs" label="Docs" onClick={() => setOpen(false)} />
           </div>
         </div>
       </nav>

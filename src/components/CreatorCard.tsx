@@ -7,7 +7,7 @@ interface CreatorCardProps {
 
 const CreatorCard: React.FC<CreatorCardProps> = ({ creator }) => {
   return (
-    <div className="bg-secondary rounded-xl p-4 flex flex-col items-center shadow-md hover:shadow-lg hover:scale-105 transition-transform duration-300">
+    <div className="bg-secondary rounded-xl p-4 flex flex-col items-center shadow-md hover:shadow-lg hover:scale-105 transition-transform duration-300 border border-muted hover:border-primary-start">
       <img
         src={creator.avatar}
         alt={creator.name}
